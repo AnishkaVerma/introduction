@@ -1,0 +1,36 @@
+/* h1{
+    color: #7d2c75;
+}
+p{
+    background-color:#47909e ;
+    color: whitesmoke;
+}
+button{
+    color:#452b29 ;
+    background-color:#b6f2c0 ;
+} */
+ /* h1{
+    text-align: center;
+    text-decoration: #63397d underline;
+ }
+ p{
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    font-size: 15px;
+    font-family: Geneva;
+    
+ }
+ a{
+    text-decoration: none;
+ } */
+  h1{
+    font-family: league spartan;
+    color: #ffa511;
+    text-align: center;
+    font-size: 55px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-decoration: teal  double underline  ;
+  }

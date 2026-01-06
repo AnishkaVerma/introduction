@@ -1,0 +1,70 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+
+}
+h3,h1{
+    color: blueviolet;
+
+}
+#myid{
+    color: darkgreen;
+}
+#login{
+    color:#967823 ;
+}
+.follow{
+    color:#d91838 ;
+}
+/* decendent  selector*/
+p a {
+    color: white;
+    background-color:black;
+}
+/* we can use class name also in place of p */
+nav ul li{
+    color: pink;
+}
+/* sibling combinator */
+p+h3{
+    text-decoration: underline;
+}
+/* child combinator */
+div > input{
+    background-color: darksalmon;
+}
+/* attribute selector */
+input[type="text"]{
+    color: chartreuse;
+    background-color: cadetblue;
+}
+/* pseudo classes */
+/* hover */
+button:hover {
+    background-color: black;
+    color: aliceblue;
+}
+/* acitve */
+button:active{
+    color: pink;
+    background-color: hotpink;
+
+}
+/* check */
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bolder;
+}
+/* nth-of-type */
+div:nth-of-type(1n) {
+    background-color: dimgrey;
+}
+/* for changing first letter */
+h1::first-letter {
+    color: blueviolet;
+}
+p::first-line {
+    color: chocolate;
+}
+p::selection{
+   background-color: lightgreen;
+}

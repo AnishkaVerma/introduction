@@ -1,0 +1,35 @@
+/* #myid{
+    border: 2px solid black;
+    height: 200px;
+    width: 70px;
+}
+
+ .circle{
+    border: 2px solid black;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+
+ }
+ #red{
+     background-color: red;
+ }
+ #yellow{
+   background-color: yellow;
+ }
+ #green{
+    background-color: green;
+ } */
+
+ div{
+  height: 150px;
+  width: 300;
+  background-color:grey ;
+  border: 5px dotted black;
+  margin-top: 20px;
+  margin-right: 1em;
+  margin-bottom: 40px;
+  margin-left: 2em;
+  padding: 1em;
+ }

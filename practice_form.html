@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="color: blueviolet;">Registration Form</h1>
+    <form action="act">
+        <input type="text" placeholder="First Name" id="namee">
+        <input type="text" placeholder="Last Name" >
+        <br>
+        please select your gender
+      
+        <select name="gen" id="gen">
+            <option value="mm">Male</option>
+            <option value="ff">Female</option>
+        </select>
+        <br>
+        <Label for="opt">do you agree to all terms of service?</Label>
+        <input type="checkbox" name="opt" id="opt" checked/>
+        Yes, I agree
+        <br>
+        <button type="submit">Register</button>
+    </form>
+
+    <!-- feedback form -->
+     <h1>Feedback form</h1>
+     <form action="/server">
+        <label for="nam">Name:</label>
+        
+        <input type="text" id="nam" placeholder="write your name">
+        <br>
+        <br>
+         <label for="mail">Email:</label>
+        <input type="text" id="mail" placeholder="write your email">
+        <br>
+        <br>
+        <label for="mess">Message:</label>
+        <br>
+        <textarea id="mess"></textarea>
+        <br>
+        <p>rate us our of 5:</p>
+        <label for="rat">1</label>
+        <input type="radio" name="rat" id="rat">
+        <br>
+           <label for="rat">2</label>
+        <input type="radio" name="rat" id="rat">
+        <br>
+           <label for="rat">3</label>
+        <input type="radio" name="rat" id="rat">
+        <br>
+           <label for="rat">4</label>
+        <input type="radio" name="rat" id="rat">
+        <br>
+           <label for="rat">5</label>
+        <input type="radio" name="rat" id="rat">
+        <br>
+        <br>
+        <br>
+        <button type="submit">Send your message!</button>
+
+
+     </form>
+</body>
+</html>
